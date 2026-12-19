@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+# Tam veri seti (89 MB) repoya eklenmez; Kaggle'dan indirilir
+data/car_prices.csv
+*.pdf
